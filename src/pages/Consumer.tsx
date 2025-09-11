@@ -75,7 +75,7 @@ export default function Consumer() {
               </div>
             </div>
 
-            <div className="flex items-center gap-4 p-4 bg-accent/5 border border-accent/20 rounded-lg">
+            <div className="flex items-center gap-4 p-4 bg-card border border-border rounded-lg">
               <Truck className="h-8 w-8 text-accent" />
               <div>
                 <p className="font-semibold">🚚 Distributor: Odisha AgriLink</p>
@@ -116,7 +116,7 @@ export default function Consumer() {
       </section>
 
       {/* Incentive Panel */}
-      <section className="bg-gradient-to-r from-primary/10 to-secondary/10 border border-primary/20 rounded-lg p-8">
+      <section className="bg-card border border-border rounded-lg p-8">
         <div className="text-center max-w-2xl mx-auto">
           <Gift className="h-12 w-12 text-primary mx-auto mb-4" />
           <h3 className="text-2xl font-bold text-card-foreground mb-4">

@@ -6,63 +6,63 @@
 
 @layer base {
   :root {
-    /* Core Colors - Professional Civic Theme */
-    --background: 248 250 252;
-    --foreground: 51 65 85;
+    /* Core Colors - Professional Civic Theme (HSL only) */
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
     
     /* Cards & Surfaces */
-    --card: 255 255 255;
-    --card-foreground: 51 65 85;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
     
     /* Popover & Overlays */
-    --popover: 255 255 255;
-    --popover-foreground: 51 65 85;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
     
     /* Primary - Agriculture Green */
-    --primary: 142 69% 58%;
-    --primary-foreground: 355 20% 98%;
+    --primary: 142 50% 36%;
+    --primary-foreground: 0 0% 98%;
     --primary-light: 142 45% 85%;
-    --primary-glow: 142 65% 45%;
+    --primary-glow: 142 60% 45%;
     
     /* Secondary - Governance Blue */
-    --secondary: 213 94% 68%;
-    --secondary-foreground: 355 20% 98%;
-    --secondary-light: 213 94% 92%;
+    --secondary: 213 90% 45%;
+    --secondary-foreground: 0 0% 98%;
+    --secondary-light: 213 90% 92%;
     
     /* Muted - Neutral Grays */
     --muted: 210 40% 96%;
-    --muted-foreground: 215 20% 40%;
+    --muted-foreground: 215 16% 47%;
     
     /* Accent - Blockchain Orange */
     --accent: 25 95% 53%;
-    --accent-foreground: 355 20% 98%;
+    --accent-foreground: 0 0% 98%;
     --accent-light: 25 95% 92%;
     
     /* Status Colors */
-    --success: 142 76% 36%;
-    --success-foreground: 355 20% 98%;
+    --success: 142 70% 40%;
+    --success-foreground: 0 0% 98%;
     --warning: 38 92% 50%;
-    --warning-foreground: 355 20% 98%;
+    --warning-foreground: 0 0% 98%;
     --destructive: 0 84% 60%;
-    --destructive-foreground: 355 20% 98%;
+    --destructive-foreground: 0 0% 98%;
     
     /* Interface Elements */
     --border: 214 32% 91%;
-    --input: 220 13% 91%;
-    --ring: 142 69% 58%;
+    --input: 214 32% 91%;
+    --ring: 142 50% 36%;
     
     /* Layout */
     --radius: 0.75rem;
 
     /* Sidebar Customization */
-    --sidebar-background: 255 255 255;
-    --sidebar-foreground: 51 65 85;
-    --sidebar-primary: 142 69% 58%;
-    --sidebar-primary-foreground: 355 20% 98%;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 215 25% 27%;
+    --sidebar-primary: 142 50% 36%;
+    --sidebar-primary-foreground: 0 0% 98%;
     --sidebar-accent: 142 45% 95%;
-    --sidebar-accent-foreground: 142 69% 25%;
+    --sidebar-accent-foreground: 142 50% 25%;
     --sidebar-border: 214 32% 91%;
-    --sidebar-ring: 142 69% 58%;
+    --sidebar-ring: 142 50% 36%;
   }
 
   .dark {
@@ -129,8 +129,9 @@
     @apply flex items-center gap-4 p-4 bg-card border border-border rounded-lg shadow-sm;
   }
   
+  /* Neutral hero background (no color filter) */
   .hero-section {
-    @apply bg-gradient-to-br from-primary/5 to-secondary/5 border-b border-border;
+    @apply bg-card border-b border-border;
   }
   
   /* Status Indicators */

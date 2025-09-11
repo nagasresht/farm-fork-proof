@@ -85,7 +85,7 @@ export default function Distributor() {
       </section>
 
       {/* Mixed Batch Example */}
-      <section className="bg-accent/5 border border-accent/20 rounded-lg p-6">
+      <section className="bg-card border border-border rounded-lg p-6">
         <h3 className="text-lg font-semibold text-card-foreground mb-4">Mixed Batch Example</h3>
         <div className="space-y-3">
           <p className="text-muted-foreground">

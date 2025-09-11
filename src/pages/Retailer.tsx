@@ -98,7 +98,7 @@ export default function Retailer() {
           </div>
           <div className="grid grid-cols-2 md:grid-cols-5 gap-2">
             {[1, 2, 3, 4, 5].map((i) => (
-              <div key={i} className="bg-accent/10 border border-accent/20 rounded p-2 text-center">
+              <div key={i} className="bg-card border border-border rounded p-2 text-center">
                 <QrCode className="h-4 w-4 mx-auto mb-1" />
                 <p className="text-xs">Packet {i}</p>
                 <p className="text-xs text-muted-foreground">1kg</p>
