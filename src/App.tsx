@@ -3,7 +3,12 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Index from "./pages/Index";
+import { DashboardLayout } from "./components/layout/DashboardLayout";
+import Home from "./pages/Home";
+import Farmer from "./pages/Farmer";
+import Distributor from "./pages/Distributor";
+import Retailer from "./pages/Retailer";
+import Consumer from "./pages/Consumer";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -15,8 +20,31 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<Index />} />
-          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+          <Route path="/" element={
+            <DashboardLayout title="AgriTrace Dashboard" subtitle="Blockchain Supply Chain Transparency">
+              <Home />
+            </DashboardLayout>
+          } />
+          <Route path="/farmer" element={
+            <DashboardLayout title="Farmer Portal" subtitle="Harvest with Confidence">
+              <Farmer />
+            </DashboardLayout>
+          } />
+          <Route path="/distributor" element={
+            <DashboardLayout title="Distributor Hub" subtitle="Seamless Batch Transfers">
+              <Distributor />
+            </DashboardLayout>
+          } />
+          <Route path="/retailer" element={
+            <DashboardLayout title="Retailer Dashboard" subtitle="Verify Before Sale">
+              <Retailer />
+            </DashboardLayout>
+          } />
+          <Route path="/consumer" element={
+            <DashboardLayout title="Consumer Portal" subtitle="Scan. Verify. Trust.">
+              <Consumer />
+            </DashboardLayout>
+          } />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
